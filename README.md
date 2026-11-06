@@ -32,20 +32,24 @@ The definition of running well will therefore be a derivative of the business mo
 
 ## 1. Site Reliability Engineering
 
+<!--lint disable double-link-->
 - [What is Site Reliability Engineering?](https://landing.google.com/sre/) - Google's foundational page on SRE.
 - [SRE Book - Google](https://sre.google/sre-book/table-of-contents/) - Free online version of the original Google SRE book.
 - [School of SRE - LinkedIn](https://github.com/linkedin/school-of-sre) - Comprehensive curriculum for onboarding new SREs, covering Linux, networking, databases, and more.
 - [How They SRE](https://github.com/upgundecha/howtheysre) - Curated collection of publicly available resources on how technology and tech-savvy organizations practice Site Reliability Engineering.
 - [SRE Interview Prep Guide](https://github.com/mxssl/sre-interview-prep-guide) - Comprehensive checklist of topics and resources to prepare for SRE interviews.
 - [Awesome SRE Cheatsheets](https://github.com/michael-kehoe/awesome-sre-cheatsheets) - Collection of cheatsheets for various SRE tools and practices.
+<!--lint enable double-link-->
 
 ## 2. SRE Culture
 
+<!--lint disable double-link-->
 - [SRE vs DevOps: What's the Difference?](https://cloud.google.com/blog/products/devops-sre/sre-vs-devops-competing-standards-or-close-friends) - Google Cloud blog post explaining the relationship between SRE and DevOps.
 - [Building Reliable Systems with SRE - Google](https://sre.google/resources/) - Collection of talks, articles, and case studies about SRE culture and practices.
 - [Blameless Post-Mortems](https://sre.google/sre-book/postmortem-culture/) - Chapter from the Google SRE book on creating a blameless post-mortem culture.
 - [Love DevOps? Wait until you meet SRE](https://www.atlassian.com/it-unplugged/devops/site-reliability-engineering-sre) - Atlassian's take on the relationship between SRE and DevOps culture.
 - [What is the role of a Site Reliability Engineer?](https://cloudacademy.com/blog/what-is-the-role-of-a-site-reliability-engineer/) - Overview of the SRE role and responsibilities.
+<!--lint enable double-link-->
 
 ## 3. DevOps
 
@@ -96,6 +100,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [Grafana OnCall](https://grafana.com/oss/oncall/) - Open source on-call management tool with calendar integration, escalation chains, and ChatOps.
 - [PagerDuty On-Call](https://www.pagerduty.com/platform/on-call-management/) - Automated scheduling, escalation policies, and on-call reporting.
 - [Being On-Call - Google SRE Book](https://sre.google/sre-book/being-on-call/) - Google's guide on on-call best practices and sustainable workloads.
+<!--lint ignore double-link-->
 - [Awesome On-Call](https://github.com/upgundecha/howtheysre#on-call) - Collection of articles on how companies handle on-call.
 
 ## 8. Chaos Engineering
@@ -105,6 +110,7 @@ The definition of running well will therefore be a derivative of the business mo
 ## 9. Automation and Toil Reduction
 
 - [Eliminating Toil - Google SRE Book](https://sre.google/sre-book/eliminating-toil/) - Chapter on identifying and reducing toil in SRE practice.
+<!--lint ignore double-link-->
 - [Rundeck](https://www.rundeck.com/) - Open source runbook automation for incident management, business continuity, and self-service operations.
 - [Ansible](https://www.ansible.com/) - Simple, agentless IT automation platform for configuration management, application deployment, and orchestration.
 - [Terraform](https://www.terraform.io/) - Infrastructure as Code tool for building, changing, and versioning infrastructure safely and efficiently.
@@ -122,6 +128,7 @@ The definition of running well will therefore be a derivative of the business mo
 
 ## 11. Runbooks and Playbooks
 
+<!--lint ignore double-link-->
 - [Rundeck](https://www.rundeck.com/) - Open source runbook automation for incident management and self-service operations.
 - [Google SRE Workbook - Practical Alerting](https://sre.google/workbook/alerting-on-slos/) - Guidelines for writing actionable alerts with associated runbooks.
 - [PagerDuty Incident Response Docs](https://response.pagerduty.com/) - Open source documentation covering PagerDuty's incident response process and runbook best practices.
@@ -146,6 +153,7 @@ The definition of running well will therefore be a derivative of the business mo
 
 ## 14. Books
 
+<!--lint ignore double-link-->
 - [Site Reliability Engineering](https://sre.google/sre-book/table-of-contents/) - The original Google SRE book, free to read online.
 - [The Site Reliability Workbook](https://sre.google/workbook/table-of-contents/) - Practical companion to the SRE book with actionable examples.
 - [Building Secure and Reliable Systems](https://sre.google/books/building-secure-reliable-systems/) - Combines security and reliability practices for designing systems.
@@ -158,8 +166,10 @@ The definition of running well will therefore be a derivative of the business mo
 
 <!--lint ignore double-link-->
 - [Observability Sandbox](https://github.com/adriannovegil/observability-sandbox) - Get up and running with Prometheus, Thanos, Grafana, and more using Docker and Docker Compose.
+<!--lint ignore double-link-->
 - [School of SRE](https://github.com/linkedin/school-of-sre) - LinkedIn's comprehensive self-study curriculum covering fundamentals to advanced SRE topics.
 - [SRE University](https://github.com/andrealmar/sre-university) - Curated list of courses and resources for learning SRE.
+<!--lint ignore double-link-->
 - [Google SRE Resources](https://sre.google/resources/) - Official Google resources including talks, blog posts, and case studies.
 - [Operate First](https://github.com/operate-first/SRE) - Community-driven SRE practices for open source cloud operations.
 
@@ -167,6 +177,7 @@ The definition of running well will therefore be a derivative of the business mo
 
 - [SREcon](https://www.usenix.org/srecon) - USENIX conference dedicated to Site Reliability Engineering.
 - [CNCF TAG Observability](https://github.com/cncf/tag-observability) - CNCF Technical Advisory Group for observability topics.
+<!--lint ignore double-link-->
 - [Google SRE Resources](https://sre.google/resources/) - Official talks, blog posts, and educational content from Google SRE teams.
 - [SRE Weekly](https://sreweekly.com/) - Weekly newsletter curating the best SRE news and articles.
 - [Awesome SRE](https://github.com/dastergon/awesome-sre) - A curated list of awesome Site Reliability and Production Engineering resources.
@@ -189,7 +200,6 @@ The definition of running well will therefore be a derivative of the business mo
 - https://github.com/upgundecha/howtheysre
 - [Site Reliability Engineering - Rodolpho Eckhardt](https://www.youtube.com/watch?v=XI2zUFIsMwg)
 - [Site Reliability Engineering at Dropbox](https://www.youtube.com/watch?v=ggizCjUCCqE)
-- [Site Reliability Engineering](https://landing.google.com/sre/)
 
 ## 18. License
 
