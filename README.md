@@ -90,7 +90,6 @@ The definition of running well will therefore be a derivative of the business mo
 - [Bigpanda](https://www.bigpanda.io/) - AIOps event correlation and automation platform.
 <!--lint ignore double-link-->
 - [OpenDuty](https://github.com/ustream/openduty) - __(Deprecated)__ Open source incident escalation tool similar to PagerDuty, no longer maintained.
-- [ngDesk](https://www.ngdesk.com/) - All-in-one application that includes support, sales, asset management, marketing and pager.
 - [Geneos](https://www.itrsgroup.com/products/geneos) - Real-time monitoring for all your environments in one platform.
 - [FireHydrant](https://www.firehydrant.com) - Tools for service catalogs, incident response, status pages, and retrospectives.
 - [Rootly](https://www.rootly.io) - Incident management platform with automated workflows and Slack integration.
@@ -115,8 +114,8 @@ The definition of running well will therefore be a derivative of the business mo
 - [Ansible](https://www.ansible.com/) - Simple, agentless IT automation platform for configuration management, application deployment, and orchestration.
 - [Terraform](https://www.terraform.io/) - Infrastructure as Code tool for building, changing, and versioning infrastructure safely and efficiently.
 - [Pulumi](https://www.pulumi.com/) - Infrastructure as Code using familiar programming languages like Python, Go, JavaScript, TypeScript, and C#.
-- [Shoreline](https://shoreline.io/) - Incident automation platform that enables on-call engineers to debug and repair production issues with real-time automation.
 - [StackStorm](https://stackstorm.com/) - Open source event-driven platform for runbook automation, ChatOps, and auto-remediation.
+- [KnoxOps](https://knoxops.app) - Production-safe AI agent for SRE operations with human review gating and built-in knowledge graph.
 
 ## 10. Capacity Planning
 
@@ -125,6 +124,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [Kubernetes Horizontal Pod Autoscaler](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) - Automatically scales the number of pods in a deployment based on observed metrics.
 - [KEDA](https://keda.sh/) - Kubernetes Event-driven Autoscaling component that provides fine-grained autoscaling for any container workload.
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
+- [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - Benchmarks a Linux server's CPU, memory and 4k random disk IOPS in about a minute, for sizing and comparing servers.
 
 ## 11. Runbooks and Playbooks
 
@@ -133,6 +133,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [Google SRE Workbook - Practical Alerting](https://sre.google/workbook/alerting-on-slos/) - Guidelines for writing actionable alerts with associated runbooks.
 - [PagerDuty Incident Response Docs](https://response.pagerduty.com/) - Open source documentation covering PagerDuty's incident response process and runbook best practices.
 - [Elastic Runbook Automation](https://www.elastic.co/guide/en/observability/current/create-alerts.html) - Guidelines for creating alerting rules with automated response actions.
+- [RMM Incident Response Runbook Template](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html) - Source-dated, 30-control checklist for readiness, detection, containment, investigation, recovery, communications, and post-incident improvement.
 
 ## 12. Performance
 
@@ -168,9 +169,11 @@ The definition of running well will therefore be a derivative of the business mo
 - [Observability Sandbox](https://github.com/adriannovegil/observability-sandbox) - Get up and running with Prometheus, Thanos, Grafana, and more using Docker and Docker Compose.
 <!--lint ignore double-link-->
 - [School of SRE](https://github.com/linkedin/school-of-sre) - LinkedIn's comprehensive self-study curriculum covering fundamentals to advanced SRE topics.
+<!--lint ignore double-link-->
 - [SRE University](https://github.com/andrealmar/sre-university) - Curated list of courses and resources for learning SRE.
 <!--lint ignore double-link-->
 - [Google SRE Resources](https://sre.google/resources/) - Official Google resources including talks, blog posts, and case studies.
+<!--lint ignore double-link-->
 - [Operate First](https://github.com/operate-first/SRE) - Community-driven SRE practices for open source cloud operations.
 
 ## 16. Community and Forums
@@ -180,23 +183,30 @@ The definition of running well will therefore be a derivative of the business mo
 <!--lint ignore double-link-->
 - [Google SRE Resources](https://sre.google/resources/) - Official talks, blog posts, and educational content from Google SRE teams.
 - [SRE Weekly](https://sreweekly.com/) - Weekly newsletter curating the best SRE news and articles.
+<!--lint ignore double-link-->
 - [Awesome SRE](https://github.com/dastergon/awesome-sre) - A curated list of awesome Site Reliability and Production Engineering resources.
 
 ## 17. References
 
+<!--lint ignore double-link-->
 - https://github.com/dastergon/awesome-sre
+<!--lint ignore double-link-->
 - https://github.com/michael-kehoe/awesome-sre-cheatsheets
+<!--lint ignore double-link-->
 - https://github.com/andrealmar/sre-university
 - https://github.com/awesome-sre/awesome-sre
 - https://github.com/jdrowne/awesome-sre-books
-- https://github.com/hekonsek/awesome-sre
 - https://github.com/mterwill/awesome-sre
+<!--lint ignore double-link-->
 - https://github.com/operate-first/SRE
 - https://github.com/SquadcastHub/awesome-sre-tools
+<!--lint ignore double-link-->
 - https://github.com/mxssl/sre-interview-prep-guide
 - https://github.com/rishiloyola/SRE-Interviews
 - https://github.com/unixorn/sysadmin-reading-list
+<!--lint ignore double-link-->
 - https://github.com/linkedin/school-of-sre
+<!--lint ignore double-link-->
 - https://github.com/upgundecha/howtheysre
 - [Site Reliability Engineering - Rodolpho Eckhardt](https://www.youtube.com/watch?v=XI2zUFIsMwg)
 - [Site Reliability Engineering at Dropbox](https://www.youtube.com/watch?v=ggizCjUCCqE)
