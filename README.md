@@ -93,6 +93,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [Geneos](https://www.itrsgroup.com/products/geneos) - Real-time monitoring for all your environments in one platform.
 - [FireHydrant](https://www.firehydrant.com) - Tools for service catalogs, incident response, status pages, and retrospectives.
 - [Rootly](https://www.rootly.io) - Incident management platform with automated workflows and Slack integration.
+- [OpenSRE (swapnildahiphale)](https://github.com/swapnildahiphale/OpenSRE) - Self-hosted AI SRE agent that investigates incidents with episodic memory, service topology, and Slack/Teams integrations.
 
 ## 7. On-Call
 
