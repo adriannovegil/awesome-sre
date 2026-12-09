@@ -86,6 +86,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [A collection of postmortem templates](https://github.com/dastergon/postmortem-templates) - Collection of templates for writing effective post-mortems.
 - [Our incident postmortem template](https://www.hostedgraphite.com/blog/incident-postmortem-template) - Hosted Graphite postmortem template.
 - [Postmortem exercise](https://docs.google.com/document/d/1ob0dfG_gefr_gQ8kbKr0kS4XpaKbc0oVAk4Te9tbDqM/edit) - Google's postmortem exercise document.
+- [November 2026 outage report](https://www.12hpy.com/blog/outages-november-2026) - Counts of the incidents 23 developer services published on their own status pages, by service, impact, weekday and hour, with median durations and a CSV of all 118 incidents.
 - [incident.io](https://incident.io/) - Incident management platform that helps teams respond, communicate, and learn from incidents directly within Slack.
 - [Squadcast](https://www.squadcast.com) - SRE platform for incident management, on-call scheduling, and reliability workflows.
 - [PagerDuty](https://www.pagerduty.com/) - Digital operations management platform for real-time incident response.
