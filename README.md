@@ -116,6 +116,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [Ansible](https://www.ansible.com/) - Simple, agentless IT automation platform for configuration management, application deployment, and orchestration.
 - [Terraform](https://www.terraform.io/) - Infrastructure as Code tool for building, changing, and versioning infrastructure safely and efficiently.
 - [Pulumi](https://www.pulumi.com/) - Infrastructure as Code using familiar programming languages like Python, Go, JavaScript, TypeScript, and C#.
+- [oxid](https://github.com/ops0-ai/oxid) - Terraform and OpenTofu engine with per-resource state, locks and a record of who ran each change.
 - [StackStorm](https://stackstorm.com/) - Open source event-driven platform for runbook automation, ChatOps, and auto-remediation.
 - [KnoxOps](https://knoxops.app) - Production-safe AI agent for SRE operations with human review gating and built-in knowledge graph.
 
