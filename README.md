@@ -118,6 +118,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [Pulumi](https://www.pulumi.com/) - Infrastructure as Code using familiar programming languages like Python, Go, JavaScript, TypeScript, and C#.
 - [StackStorm](https://stackstorm.com/) - Open source event-driven platform for runbook automation, ChatOps, and auto-remediation.
 - [KnoxOps](https://knoxops.app) - Production-safe AI agent for SRE operations with human review gating and built-in knowledge graph.
+- [Keploy](https://keploy.io/) - Open-source API regression testing tool that records API traffic and generates test cases and dependency mocks.
 
 ## 10. Capacity Planning
 
