@@ -136,6 +136,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [PagerDuty Incident Response Docs](https://response.pagerduty.com/) - Open source documentation covering PagerDuty's incident response process and runbook best practices.
 - [Elastic Runbook Automation](https://www.elastic.co/guide/en/observability/current/create-alerts.html) - Guidelines for creating alerting rules with automated response actions.
 - [RMM Incident Response Runbook Template](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html) - Source-dated, 30-control checklist for readiness, detection, containment, investigation, recovery, communications, and post-incident improvement.
+- [Renewal is not deployment](https://blog.trstctl.com/renewal-is-not-deployment) - Explains how to verify the certificate a client receives after renewal across proxies, keystores and load balancers.
 
 ## 12. Performance
 
