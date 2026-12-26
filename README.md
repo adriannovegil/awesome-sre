@@ -95,6 +95,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [Rootly](https://www.rootly.io) - Incident management platform with automated workflows and Slack integration.
 - [OpenSRE (swapnildahiphale)](https://github.com/swapnildahiphale/OpenSRE) - Self-hosted AI SRE agent that investigates incidents with episodic memory, service topology, and Slack/Teams integrations.
 - [HauntOps](https://github.com/codzz/HauntOps) - Open-source, self-hosted incident investigator that opens incidents from Alertmanager and Grafana alerts, maps stack traces to source code and commits, runs the repository's tests before and after the suspect change, and links every root-cause hypothesis to stored evidence. Messages to Jira or Slack require human approval.
+- [Mellonbot](https://www.mellonbot.app/?utm_source=github&utm_medium=directory&utm_campaign=awesome_sre) - AI SRE agent that investigates production outages across servers, cloud, and containers, finds the root cause, and walks you through the fix.
 
 ## 7. On-Call
 
