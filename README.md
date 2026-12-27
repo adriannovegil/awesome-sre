@@ -181,6 +181,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [Google SRE Resources](https://sre.google/resources/) - Official Google resources including talks, blog posts, and case studies.
 <!--lint ignore double-link-->
 - [Operate First](https://github.com/operate-first/SRE) - Community-driven SRE practices for open source cloud operations.
+- [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
 
 ## 16. Community and Forums
 
