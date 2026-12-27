@@ -182,6 +182,7 @@ The definition of running well will therefore be a derivative of the business mo
 <!--lint ignore double-link-->
 - [Operate First](https://github.com/operate-first/SRE) - Community-driven SRE practices for open source cloud operations.
 - [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
+- [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.
 
 ## 16. Community and Forums
 
