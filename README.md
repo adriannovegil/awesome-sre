@@ -11,24 +11,26 @@ The definition of running well will therefore be a derivative of the business mo
 ## Contents
 
 - [1. Site Reliability Engineering](#1-site-reliability-engineering)
-- [2. SRE Culture](#2-sre-culture)
-- [3. DevOps](#3-devops)
-- [4. Monitoring and Observability](#4-monitoring-and-observability)
-- [5. Alerting](#5-alerting)
-- [6. Incident Response and Post-Mortem](#6-incident-response-and-post-mortem)
-- [7. On-Call](#7-on-call)
-- [8. Chaos Engineering](#8-chaos-engineering)
-- [9. Automation and Toil Reduction](#9-automation-and-toil-reduction)
-- [10. Capacity Planning](#10-capacity-planning)
-- [11. Runbooks and Playbooks](#11-runbooks-and-playbooks)
-- [12. Performance](#12-performance)
-- [13. SLOs and SLIs Tools](#13-slos-and-slis-tools)
-- [14. Books](#14-books)
-- [15. Examples and Sandboxes](#15-examples-and-sandboxes)
-- [16. Community and Forums](#16-community-and-forums)
-- [17. References](#17-references)
-- [18. License](#18-license)
-- [19. Contributing](#19-contributing)
+- [2. Standards & Specifications](#2-standards--specifications)
+- [3. SRE Culture](#3-sre-culture)
+- [4. DevOps](#4-devops)
+- [5. Monitoring and Observability](#5-monitoring-and-observability)
+- [6. Alerting](#6-alerting)
+- [7. Incident Response and Post-Mortem](#7-incident-response-and-post-mortem)
+- [8. On-Call](#8-on-call)
+- [9. Chaos Engineering](#9-chaos-engineering)
+- [10. Automation and Toil Reduction](#10-automation-and-toil-reduction)
+- [11. Capacity Planning](#11-capacity-planning)
+- [12. Runbooks and Playbooks](#12-runbooks-and-playbooks)
+- [13. Performance](#13-performance)
+- [14. SLOs and SLIs Tools](#14-slos-and-slis-tools)
+- [15. Books](#15-books)
+- [16. Examples and Sandboxes](#16-examples-and-sandboxes)
+- [17. Community and Forums](#17-community-and-forums)
+- [18. Documentation](#18-documentation)
+- [19. References](#19-references)
+- [20. License](#20-license)
+- [21. Contributing](#21-contributing)
 
 ## 1. Site Reliability Engineering
 
@@ -41,7 +43,11 @@ The definition of running well will therefore be a derivative of the business mo
 - [Awesome SRE Cheatsheets](https://github.com/michael-kehoe/awesome-sre-cheatsheets) - Collection of cheatsheets for various SRE tools and practices.
 <!--lint enable double-link-->
 
-## 2. SRE Culture
+## 2. Standards & Specifications
+
+Specifications, frameworks and conventions that define interoperable reliability, monitoring and incident-management practices.
+
+## 3. SRE Culture
 
 <!--lint disable double-link-->
 - [SRE vs DevOps: What's the Difference?](https://cloud.google.com/blog/products/devops-sre/sre-vs-devops-competing-standards-or-close-friends) - Google Cloud blog post explaining the relationship between SRE and DevOps.
@@ -51,7 +57,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [What is the role of a Site Reliability Engineer?](https://cloudacademy.com/blog/what-is-the-role-of-a-site-reliability-engineer/) - Overview of the SRE role and responsibilities.
 <!--lint enable double-link-->
 
-## 3. DevOps
+## 4. DevOps
 
 - [The Phoenix Project](https://itrevolution.com/product/the-phoenix-project/) - A novel about IT, DevOps, and helping your business win.
 - [DORA Metrics](https://dora.dev/) - Research program that identifies the capabilities that drive software delivery and operations performance.
@@ -59,19 +65,19 @@ The definition of running well will therefore be a derivative of the business mo
 - [Accelerate: State of DevOps](https://cloud.google.com/devops) - Google Cloud's annual State of DevOps report and resources.
 - [The DevOps Handbook](https://itrevolution.com/product/the-devops-handbook-second-edition/) - Practical guide for implementing DevOps in any organization.
 
-## 4. Monitoring and Observability
+## 5. Monitoring and Observability
 
 <!--lint ignore double-link-->
 - [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability)
 
-## 5. Alerting
+## 6. Alerting
 
 <!--lint ignore double-link-->
 - [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability)
 - [Lapilli](https://github.com/lapilli-project/lapilli) - Replays Prometheus alerting rules over past metrics and judges each alert against an incident record, showing which rules caught incidents and which only made noise.
 - [Nightingale](https://github.com/ccfos/nightingale) - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
 
-## 6. Incident Response and Post-Mortem
+## 7. Incident Response and Post-Mortem
 
 - [A collection of post-mortems](https://github.com/danluu/post-mortems) - Curated collection of post-mortems from various companies and incidents.
 - [A collection of postmortem templates](https://github.com/dastergon/postmortem-templates) - Collection of templates for writing effective post-mortems.
@@ -99,7 +105,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [HauntOps](https://github.com/codzz/HauntOps) - Open-source, self-hosted incident investigator that opens incidents from Alertmanager and Grafana alerts, maps stack traces to source code and commits, runs the repository's tests before and after the suspect change, and links every root-cause hypothesis to stored evidence. Messages to Jira or Slack require human approval.
 - [Akmatori](https://github.com/akmatori/akmatori) - Open source (Apache-2.0), self-hosted AIOps platform that receives alerts from Alertmanager, PagerDuty, Grafana, Datadog and Zabbix webhooks, runs an LLM agent investigation through tools such as SSH, Kubernetes and VictoriaMetrics, and puts risky remediation actions behind approval in the UI or Slack.
 
-## 7. On-Call
+## 8. On-Call
 
 - [Grafana OnCall](https://grafana.com/oss/oncall/) - Open source on-call management tool with calendar integration, escalation chains, and ChatOps.
 - [PagerDuty On-Call](https://www.pagerduty.com/platform/on-call-management/) - Automated scheduling, escalation policies, and on-call reporting.
@@ -107,11 +113,11 @@ The definition of running well will therefore be a derivative of the business mo
 <!--lint ignore double-link-->
 - [Awesome On-Call](https://github.com/upgundecha/howtheysre#on-call) - Collection of articles on how companies handle on-call.
 
-## 8. Chaos Engineering
+## 9. Chaos Engineering
 
 - [My Awesome Chaos Repo ;-)](https://github.com/adriannovegil/awesome-chaos-engineering)
 
-## 9. Automation and Toil Reduction
+## 10. Automation and Toil Reduction
 
 - [Eliminating Toil - Google SRE Book](https://sre.google/sre-book/eliminating-toil/) - Chapter on identifying and reducing toil in SRE practice.
 <!--lint ignore double-link-->
@@ -122,7 +128,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [StackStorm](https://stackstorm.com/) - Open source event-driven platform for runbook automation, ChatOps, and auto-remediation.
 - [KnoxOps](https://knoxops.app) - Production-safe AI agent for SRE operations with human review gating and built-in knowledge graph.
 
-## 10. Capacity Planning
+## 11. Capacity Planning
 
 - [Capacity Planning - Google SRE Book](https://sre.google/sre-book/software-engineering-in-sre/) - Google's approach to capacity planning in SRE.
 - [Kubernetes Vertical Pod Autoscaler](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler) - Automatically adjusts the amount of CPU and memory requested by pods.
@@ -131,7 +137,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 - [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - Benchmarks a Linux server's CPU, memory and 4k random disk IOPS in about a minute, for sizing and comparing servers.
 
-## 11. Runbooks and Playbooks
+## 12. Runbooks and Playbooks
 
 <!--lint ignore double-link-->
 - [Rundeck](https://www.rundeck.com/) - Open source runbook automation for incident management and self-service operations.
@@ -140,12 +146,12 @@ The definition of running well will therefore be a derivative of the business mo
 - [Elastic Runbook Automation](https://www.elastic.co/guide/en/observability/current/create-alerts.html) - Guidelines for creating alerting rules with automated response actions.
 - [RMM Incident Response Runbook Template](https://izikipizi.github.io/nizlo-msp-operations-resources/rmm-incident-response-runbook-template.html) - Source-dated, 30-control checklist for readiness, detection, containment, investigation, recovery, communications, and post-incident improvement.
 
-## 12. Performance
+## 13. Performance
 
 <!--lint ignore double-link-->
 - [My Awesome Profiling Repo ;-)](https://github.com/adriannovegil/awesome-profiling)
 
-## 13. SLOs and SLIs Tools
+## 14. SLOs and SLIs Tools
 
 - [SLO Generator](https://github.com/google/slo-generator) - Tool by Google to compute and export Service Level Objectives, Error Budgets and Burn Rates using YAML configurations.
 - [SLO Computer](https://github.com/last9/slo-computer) - Simplifies computing SLOs, error windows and alerts.
@@ -158,7 +164,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [OpenSLO](https://openslo.com/) - Open specification for defining and interfacing with SLOs, allowing for a common, vendor-agnostic approach to reliability tracking.
 - [NthLayer](https://github.com/rsionnach/nthlayer) - Reliability requirements as code, generating Grafana dashboards, Prometheus alerts, SLOs, and PagerDuty configs from service.yaml.
 
-## 14. Books
+## 15. Books
 
 <!--lint ignore double-link-->
 - [Site Reliability Engineering](https://sre.google/sre-book/table-of-contents/) - The original Google SRE book, free to read online.
@@ -169,7 +175,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [Observability Engineering](https://www.oreilly.com/library/view/observability-engineering/9781492076438/) - Practical approach to achieving observability in distributed systems by Charity Majors, Liz Fong-Jones, and George Miranda.
 - [Chaos Engineering](https://www.oreilly.com/library/view/chaos-engineering/9781492043850/) - System resiliency in practice by Casey Rosenthal and Nora Jones.
 
-## 15. Examples and Sandboxes
+## 16. Examples and Sandboxes
 
 <!--lint ignore double-link-->
 - [Observability Sandbox](https://github.com/adriannovegil/observability-sandbox) - Get up and running with Prometheus, Thanos, Grafana, and more using Docker and Docker Compose.
@@ -184,7 +190,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
 - [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.
 
-## 16. Community and Forums
+## 17. Community and Forums
 
 - [SREcon](https://www.usenix.org/srecon) - USENIX conference dedicated to Site Reliability Engineering.
 - [CNCF TAG Observability](https://github.com/cncf/tag-observability) - CNCF Technical Advisory Group for observability topics.
@@ -194,7 +200,19 @@ The definition of running well will therefore be a derivative of the business mo
 <!--lint ignore double-link-->
 - [Awesome SRE](https://github.com/dastergon/awesome-sre) - A curated list of awesome Site Reliability and Production Engineering resources.
 
-## 17. References
+## 18. Documentation
+
+Books, papers, articles and talks for learning about SRE and related practices.
+
+### Books
+
+### Papers
+
+### Articles
+
+### Talks & Videos
+
+## 19. References
 
 <!--lint ignore double-link-->
 - https://github.com/dastergon/awesome-sre
@@ -219,11 +237,11 @@ The definition of running well will therefore be a derivative of the business mo
 - [Site Reliability Engineering - Rodolpho Eckhardt](https://www.youtube.com/watch?v=XI2zUFIsMwg)
 - [Site Reliability Engineering at Dropbox](https://www.youtube.com/watch?v=ggizCjUCCqE)
 
-## 18. License
+## 20. License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
-## 19. Contributing
+## 21. Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
 
