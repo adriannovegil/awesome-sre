@@ -153,6 +153,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [SLO exporter](https://github.com/seznam/slo-exporter) - Computes standardized SLI and SLO metrics based on events from various data sources.
 - [Pyrra](https://github.com/pyrra-dev/pyrra) - Makes SLOs with Prometheus manageable, accessible, and easy to use for everyone.
 - [Sloth](https://github.com/slok/sloth) - Easy and simple Prometheus SLO generator.
+- [slo-burn-rate-alerts](https://github.com/oreondev/helm-charts/tree/main/charts/slo-burn-rate-alerts) - Helm chart that turns a list of SLOs into multi-window burn-rate alerts and recording rules for the Prometheus Operator.
 - [Nobl9](https://www.nobl9.com/) - SLO platform that connects to any data source to provide reliability insights and error budget tracking at enterprise scale.
 - [OpenSLO](https://openslo.com/) - Open specification for defining and interfacing with SLOs, allowing for a common, vendor-agnostic approach to reliability tracking.
 - [NthLayer](https://github.com/rsionnach/nthlayer) - Reliability requirements as code, generating Grafana dashboards, Prometheus alerts, SLOs, and PagerDuty configs from service.yaml.
