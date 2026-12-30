@@ -157,6 +157,7 @@ Tools and practices for automating operations and reducing toil.
 - [StackStorm](https://stackstorm.com/) - Open source event-driven platform for runbook automation, ChatOps, and auto-remediation.
 - [KnoxOps](https://knoxops.app) - Production-safe AI agent for SRE operations with human review gating and built-in knowledge graph.
 - [Keploy](https://keploy.io/) - Open-source API regression testing tool that records API traffic and generates test cases and dependency mocks.
+- [compose-check](https://github.com/motsell/compose-check) - Open-source (MIT), zero-dependency Node.js (>=22) ESM CLI and GitHub Action running an offline migration-readiness checklist on normalized Docker Compose JSON (review cues for volumes, host paths, images, dependencies, and external resources; exits 1 only on important cues, not a Compose validator or vulnerability scanner).
 
 ## 11. Capacity Planning
 
