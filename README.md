@@ -24,15 +24,16 @@ The definition of running well will therefore be a derivative of the business mo
 - [12. Runbooks and Playbooks](#12-runbooks-and-playbooks)
 - [13. Performance](#13-performance)
 - [14. SLOs and SLIs Tools](#14-slos-and-slis-tools)
-- [15. Books](#15-books)
-- [16. Examples and Sandboxes](#16-examples-and-sandboxes)
-- [17. Community and Forums](#17-community-and-forums)
-- [18. Documentation](#18-documentation)
-- [19. References](#19-references)
-- [20. License](#20-license)
-- [21. Contributing](#21-contributing)
+- [15. Examples and Sandboxes](#15-examples-and-sandboxes)
+- [16. Community and Forums](#16-community-and-forums)
+- [17. Documentation](#17-documentation)
+- [18. References](#18-references)
+- [19. License](#19-license)
+- [20. Contributing](#20-contributing)
 
 ## 1. Site Reliability Engineering
+
+Foundational resources and references for site reliability engineering.
 
 <!--lint disable double-link-->
 - [What is Site Reliability Engineering?](https://landing.google.com/sre/) - Google's foundational page on SRE.
@@ -49,6 +50,8 @@ Specifications, frameworks and conventions that define interoperable reliability
 
 ## 3. SRE Culture
 
+Resources on SRE culture, collaboration and blameless postmortem practices.
+
 <!--lint disable double-link-->
 - [SRE vs DevOps: What's the Difference?](https://cloud.google.com/blog/products/devops-sre/sre-vs-devops-competing-standards-or-close-friends) - Google Cloud blog post explaining the relationship between SRE and DevOps.
 - [Building Reliable Systems with SRE - Google](https://sre.google/resources/) - Collection of talks, articles, and case studies about SRE culture and practices.
@@ -59,6 +62,8 @@ Specifications, frameworks and conventions that define interoperable reliability
 
 ## 4. DevOps
 
+Books, reports and roadmaps for DevOps practices and delivery performance.
+
 - [The Phoenix Project](https://itrevolution.com/product/the-phoenix-project/) - A novel about IT, DevOps, and helping your business win.
 - [DORA Metrics](https://dora.dev/) - Research program that identifies the capabilities that drive software delivery and operations performance.
 - [DevOps Roadmap](https://roadmap.sh/devops) - Community-driven roadmap for DevOps practitioners.
@@ -67,10 +72,14 @@ Specifications, frameworks and conventions that define interoperable reliability
 
 ## 5. Monitoring and Observability
 
+Resources for monitoring and understanding the state of systems and applications.
+
 <!--lint ignore double-link-->
 - [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability)
 
 ## 6. Alerting
+
+Tools and resources for alerting, notification and alert quality.
 
 <!--lint ignore double-link-->
 - [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability)
@@ -78,6 +87,8 @@ Specifications, frameworks and conventions that define interoperable reliability
 - [Nightingale](https://github.com/ccfos/nightingale) - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
 
 ## 7. Incident Response and Post-Mortem
+
+Platforms, tools and templates for responding to incidents and writing postmortems.
 
 - [A collection of post-mortems](https://github.com/danluu/post-mortems) - Curated collection of post-mortems from various companies and incidents.
 - [A collection of postmortem templates](https://github.com/dastergon/postmortem-templates) - Collection of templates for writing effective post-mortems.
@@ -107,6 +118,8 @@ Specifications, frameworks and conventions that define interoperable reliability
 
 ## 8. On-Call
 
+Tools and guidance for on-call scheduling, escalation and sustainable rotations.
+
 - [Grafana OnCall](https://grafana.com/oss/oncall/) - Open source on-call management tool with calendar integration, escalation chains, and ChatOps.
 - [PagerDuty On-Call](https://www.pagerduty.com/platform/on-call-management/) - Automated scheduling, escalation policies, and on-call reporting.
 - [Being On-Call - Google SRE Book](https://sre.google/sre-book/being-on-call/) - Google's guide on on-call best practices and sustainable workloads.
@@ -115,9 +128,13 @@ Specifications, frameworks and conventions that define interoperable reliability
 
 ## 9. Chaos Engineering
 
+Resources for practicing and learning chaos engineering.
+
 - [My Awesome Chaos Repo ;-)](https://github.com/adriannovegil/awesome-chaos-engineering)
 
 ## 10. Automation and Toil Reduction
+
+Tools and practices for automating operations and reducing toil.
 
 - [Eliminating Toil - Google SRE Book](https://sre.google/sre-book/eliminating-toil/) - Chapter on identifying and reducing toil in SRE practice.
 <!--lint ignore double-link-->
@@ -130,6 +147,8 @@ Specifications, frameworks and conventions that define interoperable reliability
 
 ## 11. Capacity Planning
 
+Resources and tools for capacity planning, scaling and resource sizing.
+
 - [Capacity Planning - Google SRE Book](https://sre.google/sre-book/software-engineering-in-sre/) - Google's approach to capacity planning in SRE.
 - [Kubernetes Vertical Pod Autoscaler](https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler) - Automatically adjusts the amount of CPU and memory requested by pods.
 - [Kubernetes Horizontal Pod Autoscaler](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) - Automatically scales the number of pods in a deployment based on observed metrics.
@@ -138,6 +157,8 @@ Specifications, frameworks and conventions that define interoperable reliability
 - [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - Benchmarks a Linux server's CPU, memory and 4k random disk IOPS in about a minute, for sizing and comparing servers.
 
 ## 12. Runbooks and Playbooks
+
+Templates, guides and tools for incident runbooks and operational playbooks.
 
 <!--lint ignore double-link-->
 - [Rundeck](https://www.rundeck.com/) - Open source runbook automation for incident management and self-service operations.
@@ -148,10 +169,14 @@ Specifications, frameworks and conventions that define interoperable reliability
 
 ## 13. Performance
 
+Resources and tools for performance analysis and optimization.
+
 <!--lint ignore double-link-->
 - [My Awesome Profiling Repo ;-)](https://github.com/adriannovegil/awesome-profiling)
 
 ## 14. SLOs and SLIs Tools
+
+Tools for defining, calculating and tracking service level objectives and indicators.
 
 - [SLO Generator](https://github.com/google/slo-generator) - Tool by Google to compute and export Service Level Objectives, Error Budgets and Burn Rates using YAML configurations.
 - [SLO Computer](https://github.com/last9/slo-computer) - Simplifies computing SLOs, error windows and alerts.
@@ -164,18 +189,9 @@ Specifications, frameworks and conventions that define interoperable reliability
 - [OpenSLO](https://openslo.com/) - Open specification for defining and interfacing with SLOs, allowing for a common, vendor-agnostic approach to reliability tracking.
 - [NthLayer](https://github.com/rsionnach/nthlayer) - Reliability requirements as code, generating Grafana dashboards, Prometheus alerts, SLOs, and PagerDuty configs from service.yaml.
 
-## 15. Books
+## 15. Examples and Sandboxes
 
-<!--lint ignore double-link-->
-- [Site Reliability Engineering](https://sre.google/sre-book/table-of-contents/) - The original Google SRE book, free to read online.
-- [The Site Reliability Workbook](https://sre.google/workbook/table-of-contents/) - Practical companion to the SRE book with actionable examples.
-- [Building Secure and Reliable Systems](https://sre.google/books/building-secure-reliable-systems/) - Combines security and reliability practices for designing systems.
-- [Implementing Service Level Objectives](https://www.oreilly.com/library/view/implementing-service-level/9781492076803/) - Step-by-step guide to creating SLIs, SLOs, and error budgets by Alex Hidalgo.
-- [Seeking SRE](https://www.oreilly.com/library/view/seeking-sre/9781491978856/) - Conversations about running production systems at scale, edited by David N. Blank-Edelman.
-- [Observability Engineering](https://www.oreilly.com/library/view/observability-engineering/9781492076438/) - Practical approach to achieving observability in distributed systems by Charity Majors, Liz Fong-Jones, and George Miranda.
-- [Chaos Engineering](https://www.oreilly.com/library/view/chaos-engineering/9781492043850/) - System resiliency in practice by Casey Rosenthal and Nora Jones.
-
-## 16. Examples and Sandboxes
+Examples, labs and learning environments for practicing SRE.
 
 <!--lint ignore double-link-->
 - [Observability Sandbox](https://github.com/adriannovegil/observability-sandbox) - Get up and running with Prometheus, Thanos, Grafana, and more using Docker and Docker Compose.
@@ -190,7 +206,9 @@ Specifications, frameworks and conventions that define interoperable reliability
 - [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
 - [Observability in a Box (OIB)](https://github.com/matijazezelj/oib) - Docker Compose observability sandbox with Prometheus, Loki, Tempo, Alloy and Grafana, plus instrumented application examples.
 
-## 17. Community and Forums
+## 16. Community and Forums
+
+Communities, conferences and newsletters for SRE practitioners.
 
 - [SREcon](https://www.usenix.org/srecon) - USENIX conference dedicated to Site Reliability Engineering.
 - [CNCF TAG Observability](https://github.com/cncf/tag-observability) - CNCF Technical Advisory Group for observability topics.
@@ -200,11 +218,20 @@ Specifications, frameworks and conventions that define interoperable reliability
 <!--lint ignore double-link-->
 - [Awesome SRE](https://github.com/dastergon/awesome-sre) - A curated list of awesome Site Reliability and Production Engineering resources.
 
-## 18. Documentation
+## 17. Documentation
 
 Books, papers, articles and talks for learning about SRE and related practices.
 
 ### Books
+
+<!--lint ignore double-link-->
+- [Site Reliability Engineering](https://sre.google/sre-book/table-of-contents/) - The original Google SRE book, free to read online.
+- [The Site Reliability Workbook](https://sre.google/workbook/table-of-contents/) - Practical companion to the SRE book with actionable examples.
+- [Building Secure and Reliable Systems](https://sre.google/books/building-secure-reliable-systems/) - Combines security and reliability practices for designing systems.
+- [Implementing Service Level Objectives](https://www.oreilly.com/library/view/implementing-service-level/9781492076803/) - Step-by-step guide to creating SLIs, SLOs, and error budgets by Alex Hidalgo.
+- [Seeking SRE](https://www.oreilly.com/library/view/seeking-sre/9781491978856/) - Conversations about running production systems at scale, edited by David N. Blank-Edelman.
+- [Observability Engineering](https://www.oreilly.com/library/view/observability-engineering/9781492076438/) - Practical approach to achieving observability in distributed systems by Charity Majors, Liz Fong-Jones, and George Miranda.
+- [Chaos Engineering](https://www.oreilly.com/library/view/chaos-engineering/9781492043850/) - System resiliency in practice by Casey Rosenthal and Nora Jones.
 
 ### Papers
 
@@ -212,36 +239,27 @@ Books, papers, articles and talks for learning about SRE and related practices.
 
 ### Talks & Videos
 
-## 19. References
-
-<!--lint ignore double-link-->
-- https://github.com/dastergon/awesome-sre
-<!--lint ignore double-link-->
-- https://github.com/michael-kehoe/awesome-sre-cheatsheets
-<!--lint ignore double-link-->
-- https://github.com/andrealmar/sre-university
-- https://github.com/awesome-sre/awesome-sre
-- https://github.com/jdrowne/awesome-sre-books
-- https://github.com/mterwill/awesome-sre
-<!--lint ignore double-link-->
-- https://github.com/operate-first/SRE
-- https://github.com/SquadcastHub/awesome-sre-tools
-<!--lint ignore double-link-->
-- https://github.com/mxssl/sre-interview-prep-guide
-- https://github.com/rishiloyola/SRE-Interviews
-- https://github.com/unixorn/sysadmin-reading-list
-<!--lint ignore double-link-->
-- https://github.com/linkedin/school-of-sre
-<!--lint ignore double-link-->
-- https://github.com/upgundecha/howtheysre
 - [Site Reliability Engineering - Rodolpho Eckhardt](https://www.youtube.com/watch?v=XI2zUFIsMwg)
 - [Site Reliability Engineering at Dropbox](https://www.youtube.com/watch?v=ggizCjUCCqE)
 
-## 20. License
+## 18. References
+
+External lists and resources related to site reliability engineering.
+
+- https://github.com/awesome-sre/awesome-sre
+- https://github.com/jdrowne/awesome-sre-books
+- https://github.com/mterwill/awesome-sre
+- https://github.com/SquadcastHub/awesome-sre-tools
+- https://github.com/rishiloyola/SRE-Interviews
+- https://github.com/unixorn/sysadmin-reading-list
+
+## 19. License
+
+This work is released under the CC0 1.0 Universal license.
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
-## 21. Contributing
+## 20. Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
 
