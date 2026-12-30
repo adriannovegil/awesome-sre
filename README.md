@@ -247,7 +247,6 @@ Books, papers, articles and talks for learning about SRE and related practices.
 External lists and resources related to site reliability engineering.
 
 - https://github.com/awesome-sre/awesome-sre
-- https://github.com/jdrowne/awesome-sre-books
 - https://github.com/mterwill/awesome-sre
 - https://github.com/SquadcastHub/awesome-sre-tools
 - https://github.com/rishiloyola/SRE-Interviews
