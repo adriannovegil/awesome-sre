@@ -116,6 +116,7 @@ Platforms, tools and templates for responding to incidents and writing postmorte
 - [OpenSRE (swapnildahiphale)](https://github.com/swapnildahiphale/OpenSRE) - Self-hosted AI SRE agent that investigates incidents with episodic memory, service topology, and Slack/Teams integrations.
 - [HauntOps](https://github.com/codzz/HauntOps) - Open-source, self-hosted incident investigator that opens incidents from Alertmanager and Grafana alerts, maps stack traces to source code and commits, runs the repository's tests before and after the suspect change, and links every root-cause hypothesis to stored evidence. Messages to Jira or Slack require human approval.
 - [Akmatori](https://github.com/akmatori/akmatori) - Open source (Apache-2.0), self-hosted AIOps platform that receives alerts from Alertmanager, PagerDuty, Grafana, Datadog and Zabbix webhooks, runs an LLM agent investigation through tools such as SSH, Kubernetes and VictoriaMetrics, and puts risky remediation actions behind approval in the UI or Slack.
+- [incident-postmortem-mcp](https://github.com/R7lab/incident-postmortem-mcp) - Zero-dependency offline Python MCP server (MIT) for log forensics, rolling z-score error spike detection, SLO burn-rate math, and blameless Markdown postmortem generation.
 
 ## 8. On-Call
 
