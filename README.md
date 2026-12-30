@@ -1,10 +1,10 @@
 # Awesome SRE [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-You want your computer systems to run well, and the subjective definition of what well means depends on the nature of the system and your goals regarding it.
+Site Reliability Engineering (SRE) is the practice of applying software engineering principles to build and operate reliable systems at scale. It covers reliability practices, monitoring and alerting, incident response, on-call, SLOs, automation, capacity planning and performance.
 
-Most of the time, the primary motivation for companies is to create profit for the owners and shareholders.
+This repository is a curated list of SRE resources, tools, practices and learning references.
 
-The definition of running well will therefore be a derivative of the business model objectives.
+Related topics such as observability, chaos engineering, profiling and software engineering are maintained in separate repositories to avoid unnecessary duplication.
 
 > "Hope is not a strategy."
 
