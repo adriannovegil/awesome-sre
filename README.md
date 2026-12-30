@@ -157,6 +157,7 @@ Tools and practices for automating operations and reducing toil.
 - [StackStorm](https://stackstorm.com/) - Open source event-driven platform for runbook automation, ChatOps, and auto-remediation.
 - [KnoxOps](https://knoxops.app) - Production-safe AI agent for SRE operations with human review gating and built-in knowledge graph.
 - [Keploy](https://keploy.io/) - Open-source API regression testing tool that records API traffic and generates test cases and dependency mocks.
+- [JEV Perspective Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - Open-source MCP server and CLI toolkit for Google Perspective API cutover with pre-audit GDPR/PIPA PII redaction, dual-write canary gating, and OpenTelemetry W3C traceparent / Prometheus SLO burn-rate alerts.
 
 ## 11. Capacity Planning
 
