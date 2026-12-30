@@ -23,7 +23,7 @@ The definition of running well will therefore be a derivative of the business mo
 - [11. Capacity Planning](#11-capacity-planning)
 - [12. Runbooks and Playbooks](#12-runbooks-and-playbooks)
 - [13. Performance](#13-performance)
-- [14. SLOs and SLIs Tools](#14-slos-and-slis-tools)
+- [14. SLOs, SLIs and Error Budgets](#14-slos-slis-and-error-budgets)
 - [15. Examples and Sandboxes](#15-examples-and-sandboxes)
 - [16. Community and Forums](#16-community-and-forums)
 - [17. Documentation](#17-documentation)
@@ -37,7 +37,6 @@ Foundational resources and references for site reliability engineering.
 
 <!--lint disable double-link-->
 - [What is Site Reliability Engineering?](https://landing.google.com/sre/) - Google's foundational page on SRE.
-- [SRE Book - Google](https://sre.google/sre-book/table-of-contents/) - Free online version of the original Google SRE book.
 - [School of SRE - LinkedIn](https://github.com/linkedin/school-of-sre) - Comprehensive curriculum for onboarding new SREs, covering Linux, networking, databases, and more.
 - [How They SRE](https://github.com/upgundecha/howtheysre) - Curated collection of publicly available resources on how technology and tech-savvy organizations practice Site Reliability Engineering.
 - [SRE Interview Prep Guide](https://github.com/mxssl/sre-interview-prep-guide) - Comprehensive checklist of topics and resources to prepare for SRE interviews.
@@ -47,6 +46,12 @@ Foundational resources and references for site reliability engineering.
 ## 2. Standards & Specifications
 
 Specifications, frameworks and conventions that define interoperable reliability, monitoring and incident-management practices.
+
+- [OpenSLO Specification](https://github.com/OpenSLO/OpenSLO) - Open specification for defining and interfacing with service level objectives.
+- [OpenMetrics](https://openmetrics.io/) - Open standard for exposing metrics at scale.
+- [OpenTelemetry Specification](https://opentelemetry.io/docs/specs/otel/) - Vendor-neutral APIs, SDKs and protocols for traces, metrics, logs and baggage.
+- [OpenTelemetry Semantic Conventions](https://opentelemetry.io/docs/specs/semconv/) - Standard names and attributes for common telemetry data.
+- [W3C Trace Context](https://www.w3.org/TR/trace-context/) - Standard HTTP headers for propagating trace context across services.
 
 ## 3. SRE Culture
 
@@ -74,17 +79,15 @@ Books, reports and roadmaps for DevOps practices and delivery performance.
 
 Resources for monitoring and understanding the state of systems and applications.
 
-<!--lint ignore double-link-->
-- [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability)
+- [Awesome Observability](https://github.com/adriannovegil/awesome-observability) - Curated list of observability tools, platforms and resources.
 
 ## 6. Alerting
 
 Tools and resources for alerting, notification and alert quality.
 
-<!--lint ignore double-link-->
-- [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability)
 - [Lapilli](https://github.com/lapilli-project/lapilli) - Replays Prometheus alerting rules over past metrics and judges each alert against an incident record, showing which rules caught incidents and which only made noise.
 - [Nightingale](https://github.com/ccfos/nightingale) - Self-hosted alerting engine for metrics, logs, and databases, including Prometheus, VictoriaMetrics, Elasticsearch, and ClickHouse.
+- [Prometheus Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/) - Handles alert routing, grouping, inhibition and silencing for Prometheus alerts.
 
 ## 7. Incident Response and Post-Mortem
 
@@ -109,7 +112,6 @@ Platforms, tools and templates for responding to incidents and writing postmorte
 - [Derdack Enterprise Alert](https://www.derdack.com/) - Enterprise alert notification software.
 - [Bigpanda](https://www.bigpanda.io/) - AIOps event correlation and automation platform.
 <!--lint ignore double-link-->
-- [OpenDuty](https://github.com/ustream/openduty) - __(Deprecated)__ Open source incident escalation tool similar to PagerDuty, no longer maintained.
 - [Geneos](https://www.itrsgroup.com/products/geneos) - Real-time monitoring for all your environments in one platform.
 - [FireHydrant](https://www.firehydrant.com) - Tools for service catalogs, incident response, status pages, and retrospectives.
 - [Rootly](https://www.rootly.io) - Incident management platform with automated workflows and Slack integration.
@@ -134,7 +136,12 @@ Tools and guidance for on-call scheduling, escalation and sustainable rotations.
 
 Resources for practicing and learning chaos engineering.
 
-- [My Awesome Chaos Repo ;-)](https://github.com/adriannovegil/awesome-chaos-engineering)
+- [Awesome Chaos Engineering](https://github.com/adriannovegil/awesome-chaos-engineering) - Curated list of chaos engineering tools, practices and case studies.
+- [Chaos Mesh](https://chaos-mesh.org/) - Cloud-native chaos engineering platform for Kubernetes.
+- [LitmusChaos](https://litmuschaos.io/) - Open-source chaos engineering platform for Kubernetes.
+- [Chaos Toolkit](https://chaostoolkit.org/) - Open-source toolkit for building and running chaos experiments.
+- [Gremlin](https://www.gremlin.com/) - Managed chaos engineering platform.
+- [AWS Fault Injection Service](https://aws.amazon.com/fis/) - Managed fault injection service for AWS workloads.
 
 ## 10. Automation and Toil Reduction
 
@@ -160,14 +167,12 @@ Resources and tools for capacity planning, scaling and resource sizing.
 - [Kubernetes Horizontal Pod Autoscaler](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) - Automatically scales the number of pods in a deployment based on observed metrics.
 - [KEDA](https://keda.sh/) - Kubernetes Event-driven Autoscaling component that provides fine-grained autoscaling for any container workload.
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
-- [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - Benchmarks a Linux server's CPU, memory and 4k random disk IOPS in about a minute, for sizing and comparing servers.
 
 ## 12. Runbooks and Playbooks
 
 Templates, guides and tools for incident runbooks and operational playbooks.
 
 <!--lint ignore double-link-->
-- [Rundeck](https://www.rundeck.com/) - Open source runbook automation for incident management and self-service operations.
 - [Google SRE Workbook - Practical Alerting](https://sre.google/workbook/alerting-on-slos/) - Guidelines for writing actionable alerts with associated runbooks.
 - [PagerDuty Incident Response Docs](https://response.pagerduty.com/) - Open source documentation covering PagerDuty's incident response process and runbook best practices.
 - [Elastic Runbook Automation](https://www.elastic.co/guide/en/observability/current/create-alerts.html) - Guidelines for creating alerting rules with automated response actions.
@@ -178,12 +183,16 @@ Templates, guides and tools for incident runbooks and operational playbooks.
 
 Resources and tools for performance analysis and optimization.
 
-<!--lint ignore double-link-->
-- [My Awesome Profiling Repo ;-)](https://github.com/adriannovegil/awesome-profiling)
+- [Awesome Profiling](https://github.com/adriannovegil/awesome-profiling) - Curated list of profilers and performance analysis tools.
+- [k6](https://k6.io/) - Developer-centric load and performance testing tool.
+- [Locust](https://locust.io/) - Open-source load testing tool written in Python.
+- [Vegeta](https://github.com/tsenart/vegeta) - HTTP load testing tool and library.
+- [Gatling](https://gatling.io/) - Load testing framework for web applications.
+- [Apache JMeter](https://jmeter.apache.org/) - Open-source load testing and performance measurement tool.
 
-## 14. SLOs and SLIs Tools
+## 14. SLOs, SLIs and Error Budgets
 
-Tools for defining, calculating and tracking service level objectives and indicators.
+Tools for defining, calculating and tracking service level objectives, indicators and error budgets.
 
 - [SLO Generator](https://github.com/google/slo-generator) - Tool by Google to compute and export Service Level Objectives, Error Budgets and Burn Rates using YAML configurations.
 - [SLO Computer](https://github.com/last9/slo-computer) - Simplifies computing SLOs, error windows and alerts.
@@ -203,11 +212,9 @@ Examples, labs and learning environments for practicing SRE.
 <!--lint ignore double-link-->
 - [Observability Sandbox](https://github.com/adriannovegil/observability-sandbox) - Get up and running with Prometheus, Thanos, Grafana, and more using Docker and Docker Compose.
 <!--lint ignore double-link-->
-- [School of SRE](https://github.com/linkedin/school-of-sre) - LinkedIn's comprehensive self-study curriculum covering fundamentals to advanced SRE topics.
 <!--lint ignore double-link-->
 - [SRE University](https://github.com/andrealmar/sre-university) - Curated list of courses and resources for learning SRE.
 <!--lint ignore double-link-->
-- [Google SRE Resources](https://sre.google/resources/) - Official Google resources including talks, blog posts, and case studies.
 <!--lint ignore double-link-->
 - [Operate First](https://github.com/operate-first/SRE) - Community-driven SRE practices for open source cloud operations.
 - [SnowOps Labs](https://github.com/snowops-oss/snowopslabs) - Local Kubernetes lab with Prometheus, Grafana, Loki and Tempo installed, plus injected faults to diagnose from the metrics, logs and traces.
@@ -220,7 +227,6 @@ Communities, conferences and newsletters for SRE practitioners.
 - [SREcon](https://www.usenix.org/srecon) - USENIX conference dedicated to Site Reliability Engineering.
 - [CNCF TAG Observability](https://github.com/cncf/tag-observability) - CNCF Technical Advisory Group for observability topics.
 <!--lint ignore double-link-->
-- [Google SRE Resources](https://sre.google/resources/) - Official talks, blog posts, and educational content from Google SRE teams.
 - [SRE Weekly](https://sreweekly.com/) - Weekly newsletter curating the best SRE news and articles.
 - [AI SRE Weekly](https://www.linkedin.com/company/ai-sre-weekly/) - Weekly newsletter tracking the AI SRE category: vendor launches, funding, incident-automation research and what changed for on-call teams.
 <!--lint ignore double-link-->
@@ -242,6 +248,9 @@ Books, papers, articles and talks for learning about SRE and related practices.
 - [Chaos Engineering](https://www.oreilly.com/library/view/chaos-engineering/9781492043850/) - System resiliency in practice by Casey Rosenthal and Nora Jones.
 
 ### Papers
+
+- [The Tail at Scale](https://dl.acm.org/doi/10.1145/2408776.2408794) - CACM paper on managing latency variability in large-scale systems.
+- [On Designing and Deploying Internet-Scale Services](https://www.usenix.org/legacy/events/lisa07/tech/full_papers/hamilton/hamilton.pdf) - LISA 2007 paper on operational practices for large-scale services.
 
 ### Articles
 
