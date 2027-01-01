@@ -157,6 +157,7 @@ Tools and practices for automating operations and reducing toil.
 - [StackStorm](https://stackstorm.com/) - Open source event-driven platform for runbook automation, ChatOps, and auto-remediation.
 - [KnoxOps](https://knoxops.app) - Production-safe AI agent for SRE operations with human review gating and built-in knowledge graph.
 - [Keploy](https://keploy.io/) - Open-source API regression testing tool that records API traffic and generates test cases and dependency mocks.
+- [Zipline](https://zipline.fast) - Hosted Linux runners for GitHub Actions from 2 to 64 vCPU, with no runner fleet to maintain.
 
 ## 11. Capacity Planning
 
